@@ -43,7 +43,7 @@ An online clothing retailer is deciding where to invest: its **mobile app** or i
 ├── data/
 │   ├── raw/            # original Kaggle file, never edited
 │   └── processed/      # cleaned data for Power BI
-├── sql/                # PostgreSQL scripts, run in numeric order
+├── sql/                # PostgreSQL scripts (run order: see "How to reproduce")
 ├── notebooks/          # Jupyter notebook with the Python analysis
 ├── powerbi/            # Power BI dashboard (.pbix)
 ├── images/             # charts and dashboard screenshots

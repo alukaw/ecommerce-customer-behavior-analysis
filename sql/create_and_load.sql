@@ -1,6 +1,6 @@
 -- Creates the customers table and loads the raw Kaggle CSV.
 -- Run from the project root in Terminal:
---   psql -d ecommerce -f sql/01_create_and_load.sql
+--   psql -d ecommerce -f sql/create_and_load.sql
 
 DROP TABLE IF EXISTS customers;
 
