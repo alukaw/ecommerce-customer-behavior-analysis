@@ -1,0 +1,15 @@
+# Python virtual environment (recreated from requirements.txt)
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Jupyter autosave checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Temporary files created by Excel / Power BI while a file is open
+~$*
